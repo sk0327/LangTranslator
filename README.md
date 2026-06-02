@@ -1,4 +1,5 @@
-# 🌐 LinguaGroq — AI Translation App
+# LANGUAGE TRANSLATING AGENT
+
 
 Blazing-fast language translation powered by **Groq** (llama-3.3-70b) and deployed on **Streamlit Cloud**.
 
